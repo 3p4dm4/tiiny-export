@@ -2,7 +2,7 @@
 
 Model export, offline quantization, and native NPU compilation toolkit for **Tiiny Pocket**.
 
-## Key Features
+## Key Features 
 
 - **Multi-Modal Exporters**: 60+ built-in exporters across LLM, VLM, embedding/reranker, OCR, and image generation ([Supported Models](docs/models/README.md)).
 - **Custom Model Graphs**: Define your own static NPU graphs and weight bindings in Python with [`tiiny_craft`](tiiny_export/vendor/tiiny_craft/README.md) ([Craft Guide](docs/exporter/craft.md)).
